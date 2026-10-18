@@ -1,0 +1,20 @@
+Sh.M Network & IT Suite
+Copyright (c) 2026 Shayan Monavari
+
+Author:  Shayan Monavari
+Website: https://shayanmonavari.ir
+GitHub:  shayanmonavari1388
+
+All rights reserved unless a separate license is granted in writing.
+
+You may use this software for internal network administration and authorized
+security testing on systems you own or have written permission to test.
+
+Unauthorized scanning, access, or attacks against third-party systems is
+prohibited and may be illegal.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM USE OF THIS SOFTWARE.

@@ -1,0 +1,51 @@
+{
+  "app": {
+    "name": "Sh.M Network & IT Suite",
+    "version": "3.2.4",
+    "organization": "Sh.M",
+    "first_run": true,
+    "author": "Shayan Monavari",
+    "website": "https://shayanmonavari.ir"
+  },
+  "ui": {
+    "theme": "dark",
+    "language": "en",
+    "sidebar_collapsed": false,
+    "font_size": 13
+  },
+  "network": {
+    "default_timeout": 5.0,
+    "ping_count": 4,
+    "traceroute_max_hops": 30,
+    "scan_rate_limit": 100
+  },
+  "database": {
+    "path": "data/shm_suite.db",
+    "echo": false
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "logs/app.log",
+    "max_bytes": 10485760,
+    "backup_count": 5,
+    "console": true
+  },
+  "retention": {
+    "raw_metrics_days": 30,
+    "aggregated_metrics_days": 365,
+    "audit_log_days": 90,
+    "scan_history_days": 180
+  },
+  "security": {
+    "require_confirmation_for_scans": true,
+    "default_scope": "localhost",
+    "developer_mode": false
+  },
+  "external_tools": {
+    "nmap": null,
+    "tshark": null,
+    "openssl": null,
+    "docker": null
+  },
+  "version": "3.2.4"
+}

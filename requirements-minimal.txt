@@ -1,0 +1,9 @@
+PySide6
+psutil
+SQLAlchemy
+dnspython
+requests
+paramiko
+cryptography
+httpx
+scapy>=2.5.0

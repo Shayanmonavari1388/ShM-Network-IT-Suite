@@ -1,0 +1,7 @@
+{
+  "id": "sample_hello",
+  "name": "Hello Sample Plugin",
+  "version": "1.0.0",
+  "description": "Example plugin that registers a simple health check",
+  "entry": "plugin.py"
+}
