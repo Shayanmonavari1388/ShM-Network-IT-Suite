@@ -2,9 +2,11 @@
 
 All notable changes to Sh.M Network & IT Suite are documented here.
 
-## Unreleased
+## v3.4.0 — 2026-12-26
 
-- Repository documentation, issue/PR templates.
+- Windows per-user installer with FA/EN license and Sh.M branding.
+- Universal Linux x86_64 AppImage + tar.gz and macOS app zip via GitHub Actions.
+- `--version` smoke check; version unified at 3.4.0.
 
 ## Earlier releases
 

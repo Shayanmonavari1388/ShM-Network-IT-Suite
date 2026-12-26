@@ -1,4 +1,4 @@
-__version__ = "3.2.4"
+__version__ = "3.4.0"
 __phase__ = "release"
 APP_NAME = "Sh.M Network & IT Suite"
 APP_ORG = "Sh.M"

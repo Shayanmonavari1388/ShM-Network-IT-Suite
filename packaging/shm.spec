@@ -26,6 +26,7 @@ a = Analysis(
     win_private_assemblies=False,
     cipher=block_cipher,
     noarchive=False,
+    optimize=2,  # release only: strip docstrings/asserts
 )
 pyz = PYZ(a.pure, a.zipped_data, cipher=block_cipher)
 exe = EXE(
@@ -35,11 +36,11 @@ exe = EXE(
     a.zipfiles,
     a.datas,
     [],
-    name="ShM_Network_IT_Suite",
-    icon=str(ROOT / "resources" / "icons" / "app.ico"),
+    name="ShM-Network-IT-Suite",
+    icon=str(ROOT / "resources" / "icons" / ("app.ico" if __import__("sys").platform == "win32" else "app.png")),
     debug=False,
     bootloader_ignore_signals=False,
-    strip=False,
-    upx=True,
+    strip=True,
+    upx=False,
     console=False,
 )

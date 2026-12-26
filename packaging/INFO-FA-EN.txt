@@ -1,0 +1,14 @@
+Sh.M Network & IT Suite v3.4.0
+Modular desktop workstation for network diagnostics, DNS, TLS and IT tools.
+ایستگاه کاری دسکتاپ ماژولار برای عیب‌یابی شبکه، DNS، TLS و ابزارهای IT.
+
+Publisher / ناشر: Shayan Monavari (Sh.M)
+Sh.M products / محصولات Sh.M: https://shm.shayanmonavari.ir
+Personal website / وب‌سایت شخصی: https://shayanmonavari.ir
+GitHub: https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite
+Instagram: @theshayanmonavari · Telegram: @Theshayanmonavari
+
+Installs per-user (no administrator rights needed).
+نصب برای کاربر فعلی انجام می‌شود و به دسترسی مدیر نیاز ندارد.
+Use network/security tools only on systems you own or may test.
+ابزارهای شبکه و امنیت را فقط روی سیستم‌های خودتان یا با اجازه تست کنید.

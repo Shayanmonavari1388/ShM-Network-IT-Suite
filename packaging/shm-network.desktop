@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Sh.M Network & IT Suite
+Comment=Network diagnostics, DNS, TLS and IT tools
+Exec=shm-network
+Icon=shm-network
+Terminal=false
+Categories=Network;System;

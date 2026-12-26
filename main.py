@@ -67,6 +67,10 @@ def _excepthook(exc_type, exc, tb) -> None:
 
 
 def main() -> int:
+    if "--version" in sys.argv[1:]:
+        from app.core.version import __version__
+        print(f"Sh.M Network & IT Suite {__version__}")
+        return 0
     sys.excepthook = _excepthook
     print("Sh.M Network & IT Suite starting...", flush=True)
 
@@ -94,7 +98,7 @@ def main() -> int:
         from app.core.version import __version__
         app.setApplicationVersion(__version__)
     except Exception:
-        app.setApplicationVersion("3.2.4")
+        app.setApplicationVersion("3.4.0")
 
     try:
         from app.bootstrap import bootstrap

@@ -10,7 +10,7 @@
 
 | Latest release | Platform | Stack | License |
 | --- | --- | --- | --- |
-| v3.3.1 | Windows 10/11 (source also runs on Linux) | Python 3.12/3.13 · PySide6 · SQLite | MIT |
+| v3.4.0 | Windows 10/11 · Linux x86_64 (AppImage/tar.gz) · macOS (unsigned zip) | Python 3.12/3.13 · PySide6 · SQLite | MIT |
 
 </div>
 
@@ -60,7 +60,7 @@
 
 | Option | Link |
 | --- | --- |
-| Ready-to-use Windows build (recommended) | [Latest release v3.3.1](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
+| Ready-to-use Windows build (recommended) | [Latest release v3.4.0](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
 | All versions | [Releases](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases) |
 | Source ZIP | [main.zip](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/archive/refs/heads/main.zip) |
 
@@ -70,7 +70,7 @@
 
 | گزینه | لینک |
 | --- | --- |
-| نسخه آماده ویندوز (پیشنهادی) | [آخرین Release نسخه v3.3.1](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
+| نسخه آماده ویندوز (پیشنهادی) | [آخرین Release نسخه v3.4.0](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) |
 | همه نسخه‌ها | [Releases](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases) |
 | ZIP کد منبع | [main.zip](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/archive/refs/heads/main.zip) |
 

@@ -1,7 +1,7 @@
 {
   "app": {
     "name": "Sh.M Network & IT Suite",
-    "version": "3.2.4",
+    "version": "3.4.0",
     "organization": "Sh.M",
     "first_run": true,
     "author": "Shayan Monavari",
@@ -47,5 +47,5 @@
     "openssl": null,
     "docker": null
   },
-  "version": "3.2.4"
+  "version": "3.4.0"
 }
