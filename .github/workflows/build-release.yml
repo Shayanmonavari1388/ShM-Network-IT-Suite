@@ -26,10 +26,10 @@ jobs:
           $env:PYTHONOPTIMIZE="2"; python -m PyInstaller --noconfirm packaging\shm.spec
           if (-not (Test-Path "dist\ShM-Network-IT-Suite.exe")) { throw "exe missing" }
           $env:PYINSTALLER_SUPPRESS_SPLASH_SCREEN="1"
-          $p=Start-Process "dist\ShM-Network-IT-Suite.exe" -ArgumentList "--version" -PassThru -RedirectStandardOutput smoke-out.txt -RedirectStandardError smoke-err.txt
+          $p=Start-Process cmd.exe -ArgumentList "/c", "dist\ShM-Network-IT-Suite.exe --version" -PassThru -RedirectStandardOutput smoke-out.txt -RedirectStandardError smoke-err.txt
           $exited=$p.WaitForExit(300000)
           Get-Content smoke-out.txt, smoke-err.txt -ErrorAction SilentlyContinue
-          if (-not $exited) { Get-Process ShM-Network-IT-Suite -ErrorAction SilentlyContinue | Format-List Id,ProcessName,CPU,StartTime,Path; $p.Kill(); throw "smoke timed out" }
+          if (-not $exited) { Get-Process ShM-Network-IT-Suite -ErrorAction SilentlyContinue | Format-List Id,ProcessName,CPU,StartTime,Path,MainWindowTitle; Get-ChildItem $env:TEMP -Directory -Filter "_MEI*" -ErrorAction SilentlyContinue | ForEach-Object { Get-Content "$($_.FullName)\logs\*" -ErrorAction SilentlyContinue }; Get-Process ShM-Network-IT-Suite -ErrorAction SilentlyContinue | Stop-Process -Force; $p.Kill(); throw "smoke timed out" }
           if ($p.ExitCode -ne 0) { throw "smoke failed" }
       - name: Build Setup
         shell: pwsh
