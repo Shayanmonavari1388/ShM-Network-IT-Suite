@@ -2,6 +2,8 @@
 
 # Sh.M Network & IT Suite
 
+<img src="resources/icons/app.png" alt="Sh.M Network and IT Suite icon" width="140">
+
 **A modular desktop workstation for network and IT administration, diagnostics, and authorized security testing.**
 
 [Download for Windows](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases/latest) · [All releases](https://github.com/Shayanmonavari1388/ShM-Network-IT-Suite/releases) · [Website](https://shayanmonavari.ir)
