@@ -14,7 +14,7 @@
 
 <div dir="rtl" align="right">
 
-**Sh.M Network & IT Suite** ایستگاه کاری دسکتاپ ماژولار برای مدیریت و عیب‌یابی شبکه و فناوری اطلاعات است؛ ساخته‌شده با Python و PySide6 توسط **شایان منوری (Shayan Monavari)** از **Sh.M Labs**. ابزارهای شبکه، DNS و TLS، کشف مجاز دستگاه و سرویس، SSH، ثبت رویداد و گزارش‌گیری را در یک رابط تیره و چندزبانه کنار هم می‌گذارد و تاریخچه بررسی‌ها را در SQLite نگه می‌دارد.
+**Sh.M Network & IT Suite** ایستگاه کاری دسکتاپ ماژولار برای مدیریت و عیب‌یابی شبکه و فناوری اطلاعات است؛ ساخته‌شده با Python و PySide6 توسط **شایان منوری (Shayan Monavari)** از **Sh.M**. ابزارهای شبکه، DNS و TLS، کشف مجاز دستگاه و سرویس، SSH، ثبت رویداد و گزارش‌گیری را در یک رابط تیره و چندزبانه کنار هم می‌گذارد و تاریخچه بررسی‌ها را در SQLite نگه می‌دارد.
 
 </div>
 
@@ -223,7 +223,7 @@ Only scan or test networks and systems you own or have explicit permission to as
 
 - [CHANGELOG.md](CHANGELOG.md) · [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · [LICENSE](LICENSE)
 - [Build guide](docs/BUILD.md) · [Architecture](docs/ARCHITECTURE.md)
-- Author: **Shayan Monavari — Sh.M Labs** · [shayanmonavari.ir](https://shayanmonavari.ir)
+- Author: **Shayan Monavari — Sh.M** · [shayanmonavari.ir](https://shayanmonavari.ir)
 
 ## License
 
