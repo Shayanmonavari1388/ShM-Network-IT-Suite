@@ -42,5 +42,5 @@ exe = EXE(
     bootloader_ignore_signals=False,
     strip=True,
     upx=False,
-    console=False,
+    console=True,
 )
