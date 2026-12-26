@@ -4,7 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 python3 -m venv .venv-macos
-.venv-macos/bin/python -m pip install --upgrade pip --no-cache-dir pyinstaller -r requirements-minimal.txt
+.venv-macos/bin/python -m pip install --upgrade pip --no-cache-dir pyinstaller Pillow -r requirements-minimal.txt
 PYTHONOPTIMIZE=2 .venv-macos/bin/python -m PyInstaller --noconfirm --optimize 2 --windowed \
   --name "ShM-Network-IT-Suite" --icon resources/icons/app.png \
   --add-data "config.json:." --add-data "plugins:plugins" --add-data "resources:resources" main.py
