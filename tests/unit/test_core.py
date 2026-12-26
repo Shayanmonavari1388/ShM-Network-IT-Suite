@@ -12,12 +12,13 @@ from app.core.config import load_config, get_config
 from app.core.events import EventBus, HostDiscovered, get_event_bus
 from app.core.task_engine import TaskEngine, TaskStatus
 from app.core.exceptions import AppError, ErrorCode
+from app.core.version import __version__
 
 
 def test_config_loads():
     cfg = load_config()
     assert cfg.app_name
-    assert cfg.version.startswith("0.1")
+    assert cfg.version == __version__
 
 
 def test_event_bus():
