@@ -40,7 +40,7 @@ exe = EXE(
     icon=str(ROOT / "resources" / "icons" / ("app.ico" if __import__("sys").platform == "win32" else "app.png")),
     debug=False,
     bootloader_ignore_signals=False,
-    strip=True,
+    strip=False,
     upx=False,
-    console=True,
+    console=False,
 )
