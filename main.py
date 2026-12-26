@@ -66,13 +66,20 @@ def _excepthook(exc_type, exc, tb) -> None:
     sys.__excepthook__(exc_type, exc, tb)
 
 
+def _safe_print(message: str) -> None:
+    try:
+        print(message, flush=True)
+    except Exception:
+        pass
+
+
 def main() -> int:
     if "--version" in sys.argv[1:]:
         from app.core.version import __version__
-        print(f"Sh.M Network & IT Suite {__version__}")
+        _safe_print(f"Sh.M Network & IT Suite {__version__}")
         return 0
     sys.excepthook = _excepthook
-    print("Sh.M Network & IT Suite starting...", flush=True)
+    _safe_print("Sh.M Network & IT Suite starting...")
 
     from PySide6.QtCore import Qt, qInstallMessageHandler, QtMsgType
     from PySide6.QtWidgets import QApplication, QMessageBox
