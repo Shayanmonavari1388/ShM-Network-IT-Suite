@@ -17,13 +17,13 @@ jobs:
       - name: Tests
         shell: pwsh
         run: |
-          py -3 -m pip install --upgrade pip pytest -r requirements-minimal.txt
-          $env:QT_QPA_PLATFORM="offscreen"; py -3 -m pytest tests/unit -q
+          python -m pip install --upgrade pip pytest -r requirements-minimal.txt
+          $env:QT_QPA_PLATFORM="offscreen"; python -m pytest tests/unit -q
       - name: Build exe
         shell: pwsh
         run: |
-          py -3 -m pip install --no-cache-dir pyinstaller
-          $env:PYTHONOPTIMIZE="2"; py -3 -m PyInstaller --noconfirm packaging\shm.spec
+          python -m pip install --no-cache-dir pyinstaller
+          $env:PYTHONOPTIMIZE="2"; python -m PyInstaller --noconfirm packaging\shm.spec
           if (-not (Test-Path "dist\ShM-Network-IT-Suite.exe")) { throw "exe missing" }
           $env:PYINSTALLER_SUPPRESS_SPLASH_SCREEN="1"
           $p=Start-Process "dist\ShM-Network-IT-Suite.exe" -ArgumentList "--version" -PassThru -RedirectStandardOutput smoke-out.txt -RedirectStandardError smoke-err.txt
